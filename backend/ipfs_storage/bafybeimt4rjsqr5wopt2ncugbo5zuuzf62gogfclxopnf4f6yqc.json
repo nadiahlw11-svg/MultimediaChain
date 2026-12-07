@@ -1,0 +1,29 @@
+{
+  "name": "ksfjecka",
+  "description": "ksfjecka adalah karya poster ciptaan Tiara Risma yang menyajikan komposisi visual terstruktur. Berdasarkan informasi kreator, sjkndckwoei alksfeuwhcn.",
+  "image": "ipfs://bafybeige2ong7u22pwxnqq2icvro46ullhih3dv52vuzaw3eac6",
+  "external_url": "http://localhost:5173",
+  "creator": "Tiara Risma",
+  "attributes": [
+    {
+      "trait_type": "Kategori",
+      "value": "Poster"
+    },
+    {
+      "trait_type": "Kreator",
+      "value": "Tiara Risma"
+    },
+    {
+      "trait_type": "Tipe Aset",
+      "value": "Multimedia Digital"
+    },
+    {
+      "trait_type": "Standar Kontrak",
+      "value": "ERC-721"
+    },
+    {
+      "trait_type": "Platform",
+      "value": "MultimediaChain"
+    }
+  ]
+}

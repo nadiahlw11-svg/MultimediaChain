@@ -1,0 +1,29 @@
+{
+  "name": "burung",
+  "description": "burung merupakan sebuah karya seni digital ciptaan abraham dalam kategori Ilustrasi. Karya ini dipublikasikan secara resmi melalui galeri MultimediaChain.",
+  "image": "ipfs://bafybeigncereffghzbxorctahtjbuvbuihpaulqrh5l6fwnv7qn",
+  "external_url": "http://localhost:5173",
+  "creator": "abraham",
+  "attributes": [
+    {
+      "trait_type": "Kategori",
+      "value": "Ilustrasi"
+    },
+    {
+      "trait_type": "Kreator",
+      "value": "abraham"
+    },
+    {
+      "trait_type": "Tipe Aset",
+      "value": "Multimedia Digital"
+    },
+    {
+      "trait_type": "Standar Kontrak",
+      "value": "ERC-721"
+    },
+    {
+      "trait_type": "Platform",
+      "value": "MultimediaChain"
+    }
+  ]
+}

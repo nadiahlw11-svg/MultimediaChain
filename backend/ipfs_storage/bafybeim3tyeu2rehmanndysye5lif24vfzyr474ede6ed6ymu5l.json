@@ -1,0 +1,29 @@
+{
+  "name": "cewe",
+  "description": "cewe merupakan sebuah karya seni digital ciptaan divani astia dalam kategori Fotografi. Karya ini dipublikasikan secara resmi melalui galeri MultimediaChain.",
+  "image": "ipfs://bafybeig5wvqst3wna4ig62o2gdddfjerfq3a2jz2pj5vlncwswx",
+  "external_url": "http://localhost:5173",
+  "creator": "divani astia",
+  "attributes": [
+    {
+      "trait_type": "Kategori",
+      "value": "Fotografi"
+    },
+    {
+      "trait_type": "Kreator",
+      "value": "divani astia"
+    },
+    {
+      "trait_type": "Tipe Aset",
+      "value": "Multimedia Digital"
+    },
+    {
+      "trait_type": "Standar Kontrak",
+      "value": "ERC-721"
+    },
+    {
+      "trait_type": "Platform",
+      "value": "MultimediaChain"
+    }
+  ]
+}

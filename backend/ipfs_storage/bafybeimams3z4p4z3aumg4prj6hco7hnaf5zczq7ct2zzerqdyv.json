@@ -1,0 +1,24 @@
+{
+  "name": "seminar",
+  "description": "seminar merupakan sebuah karya seni digital dalam kategori Fotografi. Karya ini dipublikasikan secara resmi melalui galeri MultimediaChain.",
+  "image": "ipfs://bafybeigsvnbdyz5z64okm3wv6mqh6nkeid32xtp4rrajluv74cf",
+  "external_url": "http://localhost:5173",
+  "attributes": [
+    {
+      "trait_type": "Kategori",
+      "value": "Fotografi"
+    },
+    {
+      "trait_type": "Tipe Aset",
+      "value": "Multimedia Digital"
+    },
+    {
+      "trait_type": "Standar Kontrak",
+      "value": "ERC-721"
+    },
+    {
+      "trait_type": "Platform",
+      "value": "MultimediaChain"
+    }
+  ]
+}

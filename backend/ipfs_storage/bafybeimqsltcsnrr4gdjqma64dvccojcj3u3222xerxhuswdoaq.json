@@ -1,0 +1,29 @@
+{
+  "name": "Laki-Laki",
+  "description": "Laki-Laki adalah karya poster ciptaan Tiara Risma yang menyajikan komposisi visual terstruktur. Berdasarkan informasi kreator, kashdandc akjsbcahdj.",
+  "image": "ipfs://bafybeigm2auiiwylbumrx5s54lsvvhgeda7bu24xlfx3s6ogtvx",
+  "external_url": "http://localhost:5173",
+  "creator": "Tiara Risma",
+  "attributes": [
+    {
+      "trait_type": "Kategori",
+      "value": "Poster"
+    },
+    {
+      "trait_type": "Kreator",
+      "value": "Tiara Risma"
+    },
+    {
+      "trait_type": "Tipe Aset",
+      "value": "Multimedia Digital"
+    },
+    {
+      "trait_type": "Standar Kontrak",
+      "value": "ERC-721"
+    },
+    {
+      "trait_type": "Platform",
+      "value": "MultimediaChain"
+    }
+  ]
+}

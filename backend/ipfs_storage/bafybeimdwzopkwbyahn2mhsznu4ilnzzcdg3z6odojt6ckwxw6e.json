@@ -1,0 +1,29 @@
+{
+  "name": "Sosial & Budaya",
+  "description": "Sosial & Budaya merupakan sebuah karya seni digital ciptaan Bunga Kirana dalam kategori Ilustrasi. Karya ini dipublikasikan secara resmi melalui galeri MultimediaChain.",
+  "image": "ipfs://bafybeigjphegbdzcdyrcimwvp5tad5xggz7t4olnx73dme2jtsd",
+  "external_url": "http://localhost:5173",
+  "creator": "Bunga Kirana",
+  "attributes": [
+    {
+      "trait_type": "Kategori",
+      "value": "Ilustrasi"
+    },
+    {
+      "trait_type": "Kreator",
+      "value": "Bunga Kirana"
+    },
+    {
+      "trait_type": "Tipe Aset",
+      "value": "Multimedia Digital"
+    },
+    {
+      "trait_type": "Standar Kontrak",
+      "value": "ERC-721"
+    },
+    {
+      "trait_type": "Platform",
+      "value": "MultimediaChain"
+    }
+  ]
+}

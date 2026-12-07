@@ -1,0 +1,29 @@
+{
+  "name": "girls",
+  "description": "girls merupakan sebuah karya seni digital ciptaan di dalam kategori Ilustrasi. Karya ini dipublikasikan secara resmi melalui galeri MultimediaChain.",
+  "image": "ipfs://bafybeigh4eljwilzydr567xkl6gm434w5qsqonduopw4g6vycjq",
+  "external_url": "http://localhost:5173",
+  "creator": "di",
+  "attributes": [
+    {
+      "trait_type": "Kategori",
+      "value": "Ilustrasi"
+    },
+    {
+      "trait_type": "Kreator",
+      "value": "di"
+    },
+    {
+      "trait_type": "Tipe Aset",
+      "value": "Multimedia Digital"
+    },
+    {
+      "trait_type": "Standar Kontrak",
+      "value": "ERC-721"
+    },
+    {
+      "trait_type": "Platform",
+      "value": "MultimediaChain"
+    }
+  ]
+}

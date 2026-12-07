@@ -1,0 +1,60 @@
+{
+  "dataset_summary": {
+    "total_images": 390,
+    "per_category": 130,
+    "train_count": 300,
+    "val_count": 60,
+    "test_count": 30,
+    "seed": 42
+  },
+  "CNN (MobileNetV2)": {
+    "accuracy": 1.0,
+    "macro_precision": 1.0,
+    "macro_recall": 1.0,
+    "macro_f1": 1.0,
+    "weighted_f1": 1.0,
+    "avg_inference_ms": 16.65,
+    "confusion_matrix": [
+      [
+        10,
+        0,
+        0
+      ],
+      [
+        0,
+        10,
+        0
+      ],
+      [
+        0,
+        0,
+        10
+      ]
+    ]
+  },
+  "SVM (Warna + Tekstur)": {
+    "accuracy": 0.6667,
+    "macro_precision": 0.6546,
+    "macro_recall": 0.6667,
+    "macro_f1": 0.6511,
+    "weighted_f1": 0.6511,
+    "avg_inference_ms": 0.04,
+    "confusion_matrix": [
+      [
+        9,
+        0,
+        1
+      ],
+      [
+        1,
+        7,
+        2
+      ],
+      [
+        3,
+        3,
+        4
+      ]
+    ]
+  }
+}

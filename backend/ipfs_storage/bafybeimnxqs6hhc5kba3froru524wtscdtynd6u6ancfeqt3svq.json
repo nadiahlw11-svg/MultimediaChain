@@ -1,0 +1,29 @@
+{
+  "name": "hijab hijau",
+  "description": "hijab hijau merupakan sebuah karya seni digital ciptaan nana dalam kategori Ilustrasi. Karya ini dipublikasikan secara resmi melalui galeri MultimediaChain.",
+  "image": "ipfs://bafybeigbuxufiikgqyr6zw3jj53jotl5ftgiqq6lf7dzav7folg",
+  "external_url": "http://localhost:5173",
+  "creator": "nana",
+  "attributes": [
+    {
+      "trait_type": "Kategori",
+      "value": "Ilustrasi"
+    },
+    {
+      "trait_type": "Kreator",
+      "value": "nana"
+    },
+    {
+      "trait_type": "Tipe Aset",
+      "value": "Multimedia Digital"
+    },
+    {
+      "trait_type": "Standar Kontrak",
+      "value": "ERC-721"
+    },
+    {
+      "trait_type": "Platform",
+      "value": "MultimediaChain"
+    }
+  ]
+}

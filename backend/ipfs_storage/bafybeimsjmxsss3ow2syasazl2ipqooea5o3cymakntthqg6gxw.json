@@ -1,0 +1,29 @@
+{
+  "name": "black",
+  "description": "black merupakan sebuah karya seni digital ciptaan Kula dalam kategori Fotografi. Karya ini dipublikasikan secara resmi melalui galeri MultimediaChain.",
+  "image": "ipfs://bafybeigj6lqo6lsmjdyny6bxla4alltgazlu3562zclww3augfn",
+  "external_url": "http://localhost:5173",
+  "creator": "Kula",
+  "attributes": [
+    {
+      "trait_type": "Kategori",
+      "value": "Fotografi"
+    },
+    {
+      "trait_type": "Kreator",
+      "value": "Kula"
+    },
+    {
+      "trait_type": "Tipe Aset",
+      "value": "Multimedia Digital"
+    },
+    {
+      "trait_type": "Standar Kontrak",
+      "value": "ERC-721"
+    },
+    {
+      "trait_type": "Platform",
+      "value": "MultimediaChain"
+    }
+  ]
+}

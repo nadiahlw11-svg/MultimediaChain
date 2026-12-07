@@ -1,0 +1,112 @@
+[
+  {
+    "id": 1,
+    "type": "Lengkap",
+    "title": "Senja di Mahakam",
+    "category": "fotografi",
+    "input_info": "Diambil menggunakan kamera mirrorless saat golden hour di tepian Samarinda.",
+    "output_description": "Senja di Mahakam adalah karya fotografi yang menyajikan komposisi visual terstruktur. Berdasarkan informasi kreator, diambil menggunakan kamera mirrorless saat golden hour di tepian Samarinda.",
+    "sesuai_info": "Ya",
+    "fakta_tambahan": "Tidak",
+    "bahasa_wajar": "Ya"
+  },
+  {
+    "id": 2,
+    "type": "Lengkap",
+    "title": "Lembuswana Neon",
+    "category": "ilustrasi",
+    "input_info": "Digambar digital di Procreate dengan palet warna ungu dan cyan neon bertema Kutai.",
+    "output_description": "Lembuswana Neon adalah karya ilustrasi yang menyajikan komposisi visual terstruktur. Berdasarkan informasi kreator, digambar digital di Procreate dengan palet warna ungu dan cyan neon bertema Kutai.",
+    "sesuai_info": "Ya",
+    "fakta_tambahan": "Tidak",
+    "bahasa_wajar": "Ya"
+  },
+  {
+    "id": 3,
+    "type": "Lengkap",
+    "title": "Festival Budaya Khatulistiwa",
+    "category": "poster",
+    "input_info": "Poster ajakan perayaan tari Dayak dan musik etnik di GOR Segiri Samarinda tahun 2026.",
+    "output_description": "Festival Budaya Khatulistiwa adalah karya poster yang menyajikan komposisi visual terstruktur. Berdasarkan informasi kreator, poster ajakan perayaan tari Dayak dan musik etnik di GOR Segiri Samarinda tahun 2026.",
+    "sesuai_info": "Ya",
+    "fakta_tambahan": "Tidak",
+    "bahasa_wajar": "Ya"
+  },
+  {
+    "id": 4,
+    "type": "Lengkap",
+    "title": "Kanopi Hutan Wehea",
+    "category": "fotografi",
+    "input_info": "Foto panorama tutupan kanopi hutan primer dengan kabut pagi hari.",
+    "output_description": "Kanopi Hutan Wehea adalah karya fotografi yang menyajikan komposisi visual terstruktur. Berdasarkan informasi kreator, foto panorama tutupan kanopi hutan primer dengan kabut pagi hari.",
+    "sesuai_info": "Ya",
+    "fakta_tambahan": "Tidak",
+    "bahasa_wajar": "Ya"
+  },
+  {
+    "id": 5,
+    "type": "Lengkap",
+    "title": "Enggang Vektor Modern",
+    "category": "ilustrasi",
+    "input_info": "Karya seni vektor ilustrasi burung enggang dengan ornamen geometris Dayak modern.",
+    "output_description": "Enggang Vektor Modern adalah karya ilustrasi yang menyajikan komposisi visual terstruktur. Berdasarkan informasi kreator, karya seni vektor ilustrasi burung enggang dengan ornamen geometris Dayak modern.",
+    "sesuai_info": "Ya",
+    "fakta_tambahan": "Tidak",
+    "bahasa_wajar": "Ya"
+  },
+  {
+    "id": 6,
+    "type": "Minimal",
+    "title": "Jembatan Mahkota",
+    "category": "fotografi",
+    "input_info": "foto malam hari",
+    "output_description": "Jembatan Mahkota adalah karya fotografi yang menyajikan komposisi visual terstruktur. Berdasarkan informasi kreator, foto malam hari.",
+    "sesuai_info": "Ya",
+    "fakta_tambahan": "Tidak",
+    "bahasa_wajar": "Ya"
+  },
+  {
+    "id": 7,
+    "type": "Minimal",
+    "title": "Karakter Anime Borneo",
+    "category": "ilustrasi",
+    "input_info": "ilustrasi digital",
+    "output_description": "Karakter Anime Borneo adalah karya ilustrasi yang menyajikan komposisi visual terstruktur. Berdasarkan informasi kreator, ilustrasi digital.",
+    "sesuai_info": "Ya",
+    "fakta_tambahan": "Tidak",
+    "bahasa_wajar": "Ya"
+  },
+  {
+    "id": 8,
+    "type": "Minimal",
+    "title": "Seminar Nasional AI",
+    "category": "poster",
+    "input_info": "poster acara kampus",
+    "output_description": "Seminar Nasional AI adalah karya poster yang menyajikan komposisi visual terstruktur. Berdasarkan informasi kreator, poster acara kampus.",
+    "sesuai_info": "Ya",
+    "fakta_tambahan": "Tidak",
+    "bahasa_wajar": "Ya"
+  },
+  {
+    "id": 9,
+    "type": "Kosong",
+    "title": "Karya Tanpa Keterangan A",
+    "category": "fotografi",
+    "input_info": "(kosong)",
+    "output_description": "Karya Tanpa Keterangan A merupakan sebuah karya seni digital dalam kategori Fotografi. Karya ini dipublikasikan secara resmi melalui galeri MultimediaChain.",
+    "sesuai_info": "Ya",
+    "fakta_tambahan": "Tidak",
+    "bahasa_wajar": "Ya"
+  },
+  {
+    "id": 10,
+    "type": "Kosong",
+    "title": "Karya Tanpa Keterangan B",
+    "category": "ilustrasi",
+    "input_info": "-",
+    "output_description": "Karya Tanpa Keterangan B merupakan sebuah karya seni digital dalam kategori Ilustrasi. Karya ini dipublikasikan secara resmi melalui galeri MultimediaChain.",
+    "sesuai_info": "Ya",
+    "fakta_tambahan": "Tidak",
+    "bahasa_wajar": "Ya"
+  }
+]

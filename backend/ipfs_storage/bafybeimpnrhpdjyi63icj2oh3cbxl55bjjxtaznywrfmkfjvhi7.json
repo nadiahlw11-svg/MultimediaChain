@@ -1,0 +1,29 @@
+{
+  "name": "tes",
+  "description": "tes adalah karya fotografi ciptaan Tiara Risma yang menyajikan komposisi visual terstruktur. Berdasarkan informasi kreator, hshjajxneuiwbc.",
+  "image": "ipfs://bafybeigmlnvs4lgiwe5qald23gvog3yvbmuhtg6tqie3vxbgxyn",
+  "external_url": "http://localhost:5173",
+  "creator": "Tiara Risma",
+  "attributes": [
+    {
+      "trait_type": "Kategori",
+      "value": "Fotografi"
+    },
+    {
+      "trait_type": "Kreator",
+      "value": "Tiara Risma"
+    },
+    {
+      "trait_type": "Tipe Aset",
+      "value": "Multimedia Digital"
+    },
+    {
+      "trait_type": "Standar Kontrak",
+      "value": "ERC-721"
+    },
+    {
+      "trait_type": "Platform",
+      "value": "MultimediaChain"
+    }
+  ]
+}

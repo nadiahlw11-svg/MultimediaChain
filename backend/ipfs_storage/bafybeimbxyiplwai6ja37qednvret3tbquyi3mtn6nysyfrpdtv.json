@@ -1,0 +1,24 @@
+{
+  "name": "pesawat",
+  "description": "pesawat merupakan sebuah karya seni digital dalam kategori Poster. Karya ini dipublikasikan secara resmi melalui galeri MultimediaChain.",
+  "image": "ipfs://bafybeigsd5bqgp2hviarfu3qhmxc7z2solomttxfektcdbrt75s",
+  "external_url": "http://localhost:5173",
+  "attributes": [
+    {
+      "trait_type": "Kategori",
+      "value": "Poster"
+    },
+    {
+      "trait_type": "Tipe Aset",
+      "value": "Multimedia Digital"
+    },
+    {
+      "trait_type": "Standar Kontrak",
+      "value": "ERC-721"
+    },
+    {
+      "trait_type": "Platform",
+      "value": "MultimediaChain"
+    }
+  ]
+}

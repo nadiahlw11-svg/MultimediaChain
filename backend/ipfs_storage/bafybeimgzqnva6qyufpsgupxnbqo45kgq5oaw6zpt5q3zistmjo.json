@@ -1,0 +1,29 @@
+{
+  "name": "Lingkungan",
+  "description": "Lingkungan merupakan sebuah karya seni digital ciptaan Bunga Kirana dalam kategori Poster. Karya ini dipublikasikan secara resmi melalui galeri MultimediaChain.",
+  "image": "ipfs://bafybeigqxqazzoyjlyhbol4anqqpsazmsrzrhtxrjhpvgkfgfz3",
+  "external_url": "http://localhost:5173",
+  "creator": "Bunga Kirana",
+  "attributes": [
+    {
+      "trait_type": "Kategori",
+      "value": "Poster"
+    },
+    {
+      "trait_type": "Kreator",
+      "value": "Bunga Kirana"
+    },
+    {
+      "trait_type": "Tipe Aset",
+      "value": "Multimedia Digital"
+    },
+    {
+      "trait_type": "Standar Kontrak",
+      "value": "ERC-721"
+    },
+    {
+      "trait_type": "Platform",
+      "value": "MultimediaChain"
+    }
+  ]
+}

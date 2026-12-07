@@ -1,0 +1,29 @@
+{
+  "name": "gvgvgk",
+  "description": "gvgvgk merupakan sebuah karya seni digital ciptaan bvb dalam kategori Poster. Karya ini dipublikasikan secara resmi melalui galeri MultimediaChain.",
+  "image": "ipfs://bafybeigwzutehtj6qgueawa4ae6aaivmbidvaoz5zycdqizzhc7",
+  "external_url": "http://localhost:5173",
+  "creator": "bvb",
+  "attributes": [
+    {
+      "trait_type": "Kategori",
+      "value": "Poster"
+    },
+    {
+      "trait_type": "Kreator",
+      "value": "bvb"
+    },
+    {
+      "trait_type": "Tipe Aset",
+      "value": "Multimedia Digital"
+    },
+    {
+      "trait_type": "Standar Kontrak",
+      "value": "ERC-721"
+    },
+    {
+      "trait_type": "Platform",
+      "value": "MultimediaChain"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "name": "Bumi",
+  "description": "Bumi adalah karya poster ciptaan Tiara yang menyajikan komposisi visual terstruktur. Berdasarkan informasi kreator, penghijauan bumi.",
+  "image": "ipfs://bafybeig7frydlh4zwgml7ixnngx42qnbbcn7guuoggiwk2x73jr",
+  "external_url": "http://localhost:5173",
+  "creator": "Tiara",
+  "attributes": [
+    {
+      "trait_type": "Kategori",
+      "value": "Poster"
+    },
+    {
+      "trait_type": "Kreator",
+      "value": "Tiara"
+    },
+    {
+      "trait_type": "Tipe Aset",
+      "value": "Multimedia Digital"
+    },
+    {
+      "trait_type": "Standar Kontrak",
+      "value": "ERC-721"
+    },
+    {
+      "trait_type": "Platform",
+      "value": "MultimediaChain"
+    }
+  ]
+}

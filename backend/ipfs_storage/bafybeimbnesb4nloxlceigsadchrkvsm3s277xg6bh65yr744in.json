@@ -1,0 +1,29 @@
+{
+  "name": "girls generation",
+  "description": "girls generation merupakan sebuah karya seni digital ciptaan divani astia dalam kategori Ilustrasi. Karya ini dipublikasikan secara resmi melalui galeri MultimediaChain.",
+  "image": "ipfs://bafybeigqa776gxvvhtv35itycqtna6vlwgmg2qvvg6dyq3ncl2z",
+  "external_url": "http://localhost:5173",
+  "creator": "divani astia",
+  "attributes": [
+    {
+      "trait_type": "Kategori",
+      "value": "Ilustrasi"
+    },
+    {
+      "trait_type": "Kreator",
+      "value": "divani astia"
+    },
+    {
+      "trait_type": "Tipe Aset",
+      "value": "Multimedia Digital"
+    },
+    {
+      "trait_type": "Standar Kontrak",
+      "value": "ERC-721"
+    },
+    {
+      "trait_type": "Platform",
+      "value": "MultimediaChain"
+    }
+  ]
+}

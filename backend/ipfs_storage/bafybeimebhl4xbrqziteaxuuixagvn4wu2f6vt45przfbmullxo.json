@@ -1,0 +1,24 @@
+{
+  "name": "cewe",
+  "description": "cewe merupakan sebuah karya seni digital dalam kategori Ilustrasi. Karya ini dipublikasikan secara resmi melalui galeri MultimediaChain.",
+  "image": "ipfs://bafybeigb6ekrkdwxdcnpdof7nzcrke4zmh2anf34zj7kenvzmni",
+  "external_url": "http://localhost:5173",
+  "attributes": [
+    {
+      "trait_type": "Kategori",
+      "value": "Ilustrasi"
+    },
+    {
+      "trait_type": "Tipe Aset",
+      "value": "Multimedia Digital"
+    },
+    {
+      "trait_type": "Standar Kontrak",
+      "value": "ERC-721"
+    },
+    {
+      "trait_type": "Platform",
+      "value": "MultimediaChain"
+    }
+  ]
+}
