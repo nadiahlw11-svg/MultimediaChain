@@ -9,12 +9,12 @@
 
 ## 👥 Tim Pengembang (Tabel 1 Proposal)
 
-| No | Nama Anggota | NIM | Peran & Tanggung Jawab Utama |
-|:---:|:---|:---:|:---|
-| 1 | **Divani Astia Puri** | 246651006 | **Frontend Lead:** Antarmuka website React + Vite, Desain UI/UX estetis, Halaman Upload & Galeri |
-| 2 | **Hilwa Nadia** | 246651008 | **AI Lead:** Dataset berizin, Transfer Learning CNN (MobileNetV2), SVM, Evaluasi & Draf LLM |
-| 3 | **Titania Nurdifya Eka Sasti** | 246651021 | **Blockchain Lead:** Smart Contract ERC-721, Kontrol Akses Kurator, Anti-Duplikasi, IPFS & Wallet |
-| 4 | **Tiara Risma Ardhyta Adiyati** | 246651023 | **Integration & QA Lead:** Integrasi 3 layanan sistem, Pengujian End-to-End, Dokumentasi & Deployment |
+| No | Nama Anggota | Peran & Tanggung Jawab Utama |
+|:---:|:---|:---|
+| 1 | **Divani Astia Puri** | **Frontend Lead:** Antarmuka website React + Vite, Desain UI/UX estetis, Halaman Upload & Galeri |
+| 2 | **Hilwa Nadia** | **AI Lead:** Dataset berizin, Transfer Learning CNN (MobileNetV2), SVM, Evaluasi & Draf LLM |
+| 3 | **Titania Nurdifya Eka Sasti** | **Blockchain Lead:** Smart Contract ERC-721, Kontrol Akses Kurator, Anti-Duplikasi, IPFS & Wallet |
+| 4 | **Tiara Risma Ardhyta Adiyati** | **Integration & QA Lead:** Integrasi 3 layanan sistem, Pengujian End-to-End, Dokumentasi & Deployment |
 
 ---
 

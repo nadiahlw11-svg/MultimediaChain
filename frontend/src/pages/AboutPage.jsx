@@ -16,28 +16,24 @@ export default function AboutPage() {
   const teamMembers = [
     {
       name: "Divani Astia Puri",
-      nim: "246651006",
       role: "Frontend & UI/UX Developer",
       tasks: "Arsitektur frontend React + Vite, desain antarmuka estetis, alur galeri & unggah, integrasi ethers.js.",
       badge: "Frontend Lead",
     },
     {
       name: "Hilwa Nadia",
-      nim: "246651008",
       role: "AI & Machine Learning Engineer",
       tasks: "Penyusunan dataset berizin 3 kategori, pelatihan CNN MobileNetV2, model pembanding SVM, dan draf LLM.",
       badge: "AI Specialist",
     },
     {
       name: "Titania Nurdifya Eka Sasti",
-      nim: "246651021",
       role: "Blockchain & Smart Contract Engineer",
       tasks: "Smart contract Solidity ERC-721, kontrol peran CURATOR_ROLE, pencegahan duplikasi karya, dan IPFS Pinning.",
       badge: "Smart Contract Lead",
     },
     {
       name: "Tiara Risma Ardhyta Adiyati",
-      nim: "246651023",
       role: "System Integration & QA Engineer",
       tasks: "Pengujian menyeluruh end-to-end, orkestrasi integrasi tiga layanan, dokumentasi deployment, dan laporan akhir.",
       badge: "Integration & QA",
@@ -82,7 +78,6 @@ export default function AboutPage() {
                 <span className="member-role-badge">{m.badge}</span>
               </div>
               <h3 className="member-name">{m.name}</h3>
-              <span className="member-nim mono">NIM: {m.nim}</span>
               <p className="member-role-desc">{m.role}</p>
               <div className="member-tasks-box">
                 <strong>Fokus Tugas:</strong>
