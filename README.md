@@ -20,6 +20,25 @@
 
 ## 🌟 Fitur Utama Sistem
 
+
+---
+
+## 📸 Tangkapan Layar Aplikasi
+
+> *Seluruh tangkapan layar berikut menggunakan data demo dan akun uji lokal.*
+
+### 1. Halaman Utama & Galeri Karya
+![Portal Publik dan Galeri MultimediaChain](PENGUMPULAN_PROYEK_TERPADU_TIM5A/02_Data_dan_Aset/Aset_Visual_dan_Tangkapan_Layar/screenshot_1795515430841_655a610c.jpg)
+*Halaman utama portal publik dan galeri karya dengan akses peran (Kreator, Kurator, Galeri), filter kategori (Fotografi, Ilustrasi, Poster), dan pencarian karya.*
+
+### 2. Fitur Inti: Kirim Karya & Rekomendasi AI
+![Halaman Kirim Karya dan Analisis AI](PENGUMPULAN_PROYEK_TERPADU_TIM5A/02_Data_dan_Aset/Aset_Visual_dan_Tangkapan_Layar/screenshot_1795501767521_434e4752.jpg)
+*Halaman pengajuan karya yang terhubung dengan rekomendasi kategori MobileNetV2, draf cerita karya dari LLM, serta status akun uji/kurator.*
+
+### 3. Fitur Inti: Detail Karya NFT, IPFS & Transfer Kepemilikan
+![Detail Karya NFT dan Verifikasi Blockchain IPFS](PENGUMPULAN_PROYEK_TERPADU_TIM5A/02_Data_dan_Aset/Aset_Visual_dan_Tangkapan_Layar/screenshot_1795496923371_8c80c673.jpg)
+*Halaman detail karya yang menampilkan verifikasi ERC-721, token URI IPFS, hash transaksi, serta fitur uji transfer kepemilikan NFT.*
+
 1. **🎨 Desain UI Estetis & Ramah Pemula:**
    - Nuansa *dark luxury canvas* dengan aksen neon glowing (indigo, cyan, emerald).
    - Dilengkapi *Modal Panduan Pemula* interaktif yang menjelaskan integrasi AI dan Blockchain dalam 4 langkah visual.
