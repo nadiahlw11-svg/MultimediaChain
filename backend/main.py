@@ -20,7 +20,7 @@ load_dotenv()
 
 app = FastAPI(
     title="MultimediaChain AI & IPFS Backend",
-    description="Backend inferensi AI (Klasifikasi Karya + LLM Deskripsi) dan Layanan Penyimpanan IPFS untuk MultimediaChain",
+    description="Backend inferensi AI (Klasifikasi Karya + Penyusun Draf Deskripsi Berbasis Templat) dan Layanan Penyimpanan IPFS untuk MultimediaChain",
     version="1.0.0",
 )
 
@@ -93,8 +93,8 @@ SYSTEM_PROMPT = (
 
 def generate_faithful_description(title: str, info: str, category: str, creator: str = "") -> str:
     """
-    Menghasilkan draf deskripsi yang setia pada fakta pengguna tanpa halusinasi,
-    sesuai aturan ketat proposal MultimediaChain Bagian 4.1 dan 6.1.
+    Menyusun draf deskripsi awal berbasis templat deterministik dari masukan pengguna
+    sebelum ditinjau oleh kurator.
     """
     title = title.strip()
     category_cap = category.capitalize()
@@ -103,14 +103,14 @@ def generate_faithful_description(title: str, info: str, category: str, creator:
     creator_phrase = f" ciptaan {creator}" if creator else ""
 
     if not info or info.lower() in ["(tidak ada)", "tidak ada", "-", "none", ""]:
-        return f"{title} merupakan sebuah karya seni digital{creator_phrase} dalam kategori {category_cap}. Karya ini dipublikasikan secara resmi melalui galeri MultimediaChain."
+        return f"{title} merupakan draf karya seni digital{creator_phrase} dalam kategori {category_cap}. Deskripsi tambahan belum disertakan oleh kreator."
 
-    # Jika info diberikan, rangkai kalimat deskriptif yang rapi tanpa menambah spekulasi baru
+    # Jika info diberikan, rangkai kalimat deskriptif berbasis templat dari masukan pengguna
     if not info.endswith("."):
         info += "."
 
-    sentence_1 = f"{title} adalah karya {category}{creator_phrase} yang menyajikan komposisi visual terstruktur."
-    sentence_2 = f"Berdasarkan informasi kreator, {info[0].lower() + info[1:]}"
+    sentence_1 = f"{title} adalah karya {category}{creator_phrase} dengan komposisi visual yang diajukan untuk kurasi."
+    sentence_2 = f"Berdasarkan catatan kreator, {info[0].lower() + info[1:]}"
     return f"{sentence_1} {sentence_2}"
 
 
@@ -333,9 +333,9 @@ def describe(body: DescribeIn):
             # Fallback jika terjadi kendala kuota atau koneksi
             pass
 
-    # Engine draf deskripsi deterministik berprinsip zero-hallucination
+    # Penyusun draf deskripsi deterministik berbasis templat
     desc = generate_faithful_description(title, body.info, body.category, body.creator or "")
-    return {"description": desc, "engine": "MultimediaChain Natural Language Generator (Rule-based LLM Fallback)"}
+    return {"description": desc, "engine": "MultimediaChain Template-Based Draft Composer"}
 
 
 @app.post("/ipfs/publish")
